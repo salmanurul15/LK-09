@@ -9,7 +9,8 @@
 
 # Tampilan Halaman Utama
 <p align="center">
-    <img src="public/images/create.png" width="500" alt="Halaman Utama">
+    <img src="TampilanHalamanUtama.jpg" width="500" alt="Halaman Utama">
+
 </p>
 
 # LK-09
@@ -20,7 +21,7 @@ Mata Kuliah: Pemrograman Web<br>
 ## Preview Aplikasi
 
 ### Halaman Tambah Buku
-<img src="public/images/create.png" width="500" alt="Tambah Buku">
+<img src="TampilanHalamanTambahBuku.png" width="500" alt="Tambah Buku">
 
 ### Halaman Edit Buku
-<img src="public/images/create.png" width="500" alt="Edit Buku">
+<img src="TampilanHalamanEditBuku.png" width="500" alt="Edit Buku">
